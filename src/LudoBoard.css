@@ -2,8 +2,11 @@
     background-color: rgb(186, 215, 241);
     height: 100vh;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    /* justify-content: center; */
     align-items: center;
+    font-size: 2rem;
+    padding-top: 15rem;
 }
 
 .board{
