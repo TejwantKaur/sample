@@ -3,16 +3,19 @@ import MsgBox from './MsgBox'
 import Product from './Product'
 import LudoBoard from './LudoBoard'
 import TodoList from './TodoList'
+
 import Lottery from './Lottery'
 import { sum } from './helper'
 
-import './LudoBoard.css'
+import Form from './Form'
+
+// import './LudoBoard.css'
 
 function App() {
 
   let winCondition = (ticket) => {
     // return sum(ticket) === 15;
-
+    
     // every num should be equal;
     // return ticket.every((num) => num === ticket[0]); // every num should match with each other;
     
@@ -22,16 +25,19 @@ function App() {
 
   return (
     <>
-    <div className="container">
-      <Lottery n={3} winCondition={ winCondition }/>  {/*  n and winning sum */}
+    {/* <div className="container">
+      <Lottery n={3} winCondition={ winCondition }/>   n and winning sum 
+    </div> */}
 
       {/* <Ticket ticket={[6,7,8]}/>
       <Ticket ticket={[3,1,7,9,5]}/> */}
       {/* <TicketNum num = {5} />
       <TicketNum num = {4} />
       <TicketNum num = {6} /> */}
-    </div>
       
+      <div className='container'>
+        <Form />
+      </div>
     </>
   )
 }
